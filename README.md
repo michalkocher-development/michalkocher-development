@@ -12,6 +12,6 @@ I build applications of large language models: RAG pipelines, agents, document p
 4. **Stellar Notebook** (private). A personal notebook with a background agent: hybrid search scored by a decision model, an MCP server, a mobile PWA.
 5. **AI Safety Lab** (coming soon). Back to safety, with decision models as guardrails at four checkpoints of an agent, automated red teaming and policy hardening.
 
-Also: [interactive visualisations of classification algorithms](https://github.com/michalkocher-development/wizualizacje-klasyfikacja) for ML workshops in the Data Science student club. Older projects live on my previous account, [Mikele-Kochas](https://github.com/Mikele-Kochas).
+Also: [interactive visualisations of classification algorithms](https://github.com/michalkocher-development/wizualizacje-klasyfikacja) for ML workshops in the Data Science student club. Older projects live on my previous account, [Mikele-Kochas](https://github.com/Mikele-Kochas). You may see them all right there: https://michalkocher-development.github.io/wizualizacje-klasyfikacja/
 
 **Stack:** Python · LangGraph · FastAPI · Docker · RAG · spaCy / Stanza · OpenAI, Gemini, local LLMs (Ollama) · MCP · Claude Code
